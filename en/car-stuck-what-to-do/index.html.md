@@ -8,7 +8,7 @@ lang: en
 
 Stuck in mud, snow or sand? The first few minutes matter most — the wrong move buries the car deeper or damages it. Here's what to do.
 
-## Car stuck — what to do?
+## 7 tips
 
 - Don't floor it — A spinning wheel throws out mud or snow and the car sinks deeper. Use gentle throttle.
 - Try reversing out — Often the easiest way out is the way you came in — your own tracks are the firmest.

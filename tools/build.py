@@ -366,7 +366,7 @@ def build_guide(lang):
   {breadcrumb_html(crumbs)}
   <h1 class="font-head text-3xl font-extrabold leading-tight sm:text-5xl">{escape(g['h1'])}</h1>
   <p class="mt-4 text-lg leading-relaxed text-zinc-300">{escape(g['intro'])}</p>
-  <h2 class="mt-10 font-head text-2xl font-bold">{escape(g['steps_h'])}</h2>
+  <h2 class="mt-10 font-head text-2xl font-bold">{escape(g['tips_h'])}</h2>
   <ol class="mt-5 space-y-3">{steps}</ol>
   <h2 class="mt-10 font-head text-2xl font-bold">{escape(g['safety_h'])}</h2>
   {ul(g['safety'])}
@@ -387,7 +387,7 @@ def build_guide(lang):
     schema = [business_ld(lang), article, howto, faq_ld(g["faq"]), crumbs_ld(crumbs)]
     write(urls[lang], page(lang, urls[lang], urls, g["title"], g["desc"], g["kw"], schema, body, g["h1"], og_type="article"))
     return dict(url=urls[lang], title=g["title"], h1=g["h1"], lead=g["intro"],
-                sections=[(g["steps_h"], [f"{t} — {x}" for t, x in g["steps"]]), (g["safety_h"], g["safety"])], faq=g["faq"])
+                sections=[(g["tips_h"], [f"{t} — {x}" for t, x in g["steps"]]), (g["safety_h"], g["safety"])], faq=g["faq"])
 
 
 def build_about(lang):
