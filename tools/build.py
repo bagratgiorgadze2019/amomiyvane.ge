@@ -29,7 +29,11 @@ TODAY = date.today().isoformat()
 INDEXNOW_KEY = "3079b0de74bc0c29d8bc07dab9c561d2"
 # real pixel sizes of the responsive images (never upscaled)
 IMG = {"snow": (900, 675), "frost": (960, 540), "loaded": (960, 540), "field": (960, 540), "field-side": (960, 540),
-       "field-front": (960, 540), "crane": (960, 720)}
+       "field-front": (960, 540), "crane": (960, 720), "hero": (800, 600),
+       # free photos, Unsplash License (commercial use OK, no attribution required) — sources in assets/PHOTO-CREDITS.txt
+       "mud": (960, 643), "snowcar": (960, 640), "ditch": (960, 636), "pothole": (960, 720), "icyroad": (960, 640), "sand": (960, 640),
+       "stuck4x4": (960, 540), "offroad": (960, 540), "construction": (960, 640), "trucks": (960, 720), "atv": (960, 720), "suvmud": (960, 640),
+       "tbilisi": (960, 720), "gudauri": (960, 640), "bakuriani": (960, 720)}
 AREAS_SERVED = ["Tbilisi", "Tskneti", "Kojori", "Okrokana", "Mtskheta", "Saguramo", "Natakhtari", "Rustavi", "Gardabani", "Gudauri", "Bakuriani"]
 
 ICON = lambda d, cls="h-6 w-6": f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -133,6 +137,13 @@ def picture(name, alt, eager=False):
     return (f'<picture><source type="image/avif" srcset="{srcset("avif")}" sizes="(min-width:1024px) 480px, 100vw">'
             f'<source type="image/webp" srcset="{srcset("webp")}" sizes="(min-width:1024px) 480px, 100vw">'
             f'<img src="/assets/{name}-960.jpg" width="{w}" height="{h}" alt="{escape(alt)}" {load} decoding="async" class="h-full w-full object-cover"></picture>')
+
+
+def thumb(name, alt):
+    w, h = IMG[name]
+    ss = lambda ext: f"/assets/{name}-480.{ext} 480w"
+    return (f'<picture><source type="image/avif" srcset="{ss("avif")}" sizes="96px"><source type="image/webp" srcset="{ss("webp")}" sizes="96px">'
+            f'<img src="/assets/{name}-480.jpg" width="480" height="{round(480 * h / w)}" alt="{escape(alt)}" loading="lazy" decoding="async" class="h-full w-full object-cover"></picture>')
 
 
 def faq_html(items):
@@ -250,10 +261,12 @@ def breadcrumb_html(items):
 
 def card(p, lang):
     d = p[lang]
-    return (f'<a href="{url_of(p["slug"], lang)}" class="group flex items-start gap-4 rounded-2xl bg-zinc-900 p-5 ring-1 ring-zinc-800 transition hover:ring-brand-300/60">'
-            f'<span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-300/10 text-brand-300 ring-1 ring-brand-300/25">{ICON(p["icon"])}</span>'
-            f'<span class="min-w-0"><span class="block font-head text-lg font-bold leading-snug text-white group-hover:text-brand-300">{escape(d["h1"])}</span>'
-            f'<span class="mt-1 block text-sm text-zinc-400">{escape(d["card"])}</span></span></a>')
+    return (f'<a href="{url_of(p["slug"], lang)}" class="group flex items-center gap-4 rounded-2xl bg-zinc-900 p-3 ring-1 ring-zinc-800 transition hover:ring-brand-300/60 active:scale-[.99]">'
+            f'<span class="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-zinc-800 sm:h-24 sm:w-24">{thumb(p["img"], d["h1"])}'
+            f'<span class="absolute bottom-1 right-1 grid h-7 w-7 place-items-center rounded-lg bg-zinc-950/85 text-brand-300 ring-1 ring-brand-300/30">{ICON(p["icon"], "h-4 w-4")}</span></span>'
+            f'<span class="min-w-0 flex-1"><span class="block font-head text-base font-bold leading-snug text-white group-hover:text-brand-300 sm:text-lg">{escape(d["h1"])}</span>'
+            f'<span class="mt-1 block text-sm leading-snug text-zinc-400">{escape(d["card"])}</span></span>'
+            f'<span class="shrink-0 text-xl text-zinc-500 group-hover:text-brand-300" aria-hidden="true">›</span></a>')
 
 
 def hero(lang, kicker, h1, lead, img, alt, crumbs=None, eager=True):
@@ -286,7 +299,7 @@ def build_home(lang):
   <div class="mt-6 grid gap-3 {cols}">{inner}</div>
 </section>'''
     guide = url_of(GUIDE["slug"], lang)
-    body = (hero(lang, H["kicker"], H["h1"], H["lead"], "snow", H["photo_alt"])
+    body = (hero(lang, H["kicker"], H["h1"], H["lead"], "hero", H["photo_alt"])
             + sec("cases", U["cases_h"], grid("case"))
             + sec("methods", U["methods_h"], grid("method"))
             + sec("vehicles", U["vehicles_h"], grid("vehicle"), "sm:grid-cols-2")

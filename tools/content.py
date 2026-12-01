@@ -70,19 +70,19 @@ HOME = {
                kw="მანქანის ამოყვანა, ჩარჩენილი მანქანის ამოყვანა, ჩავარდნილი მანქანის ამოყვანა, ტალახიდან ამოყვანა, თოვლიდან ამოყვანა, ბუქსირით დახმარება, ჯალამბარი, თბილისი",
                h1="ჩარჩი ტალახში? ჩარჩი თოვლში? ამოგიყვანთ",
                lead="ჩარჩენილი ან არხში ჩავარდნილი მანქანის ამოყვანა თბილისსა და შემოგარენში — ჯალამბრით, ამწით ან ჯიპით. დაგვირეკეთ ან გამოგვიგზავნეთ ლოკაცია — ჩამოვალთ დღე და ღამე.",
-               kicker="მანქანის ამოყვანა · 24/7", photo_alt="ჩვენი წითელი ევაკუატორი თოვლიან ტყის გზაზე"),
+               kicker="მანქანის ამოყვანა · 24/7", photo_alt="მანქანის ბორბალი — დახმარება გზაზე 24/7"),
     "en": dict(title="Car stuck in mud or snow? Vehicle recovery in Tbilisi 24/7",
                desc="Car stuck in mud or snow? We pull out stuck and ditched vehicles in Tbilisi and around, Gudauri and Bakuriani — with a winch, crane or 4x4, 24/7. ☎ +995 514 90 80 90",
                kw="car stuck in mud Tbilisi, car stuck in snow Georgia, vehicle recovery Tbilisi, winch out service, car stuck in ditch, Gudauri stuck in snow",
                h1="Stuck in mud? Stuck in snow? We'll pull you out",
                lead="Recovery of stuck and ditched vehicles in Tbilisi and around — with a winch, a crane or a 4x4. Call us or send your location — we come day and night.",
-               kicker="Vehicle recovery · 24/7", photo_alt="Our red tow truck on a snowy forest road"),
+               kicker="Vehicle recovery · 24/7", photo_alt="Car wheel — roadside help 24/7"),
     "ru": dict(title="Вытащить машину из грязи и снега в Тбилиси — помощь 24/7",
                desc="Застряли в грязи или снегу? Вытащим застрявшую машину или машину из кювета в Тбилиси и окрестностях, в Гудаури и Бакуриани — лебёдкой, краном или внедорожником, 24/7. ☎ +995 514 90 80 90",
                kw="вытащить машину из грязи, вытащить машину из снега, вытащить машину из кювета, застрял в грязи помощь, застрял в снегу помощь, Тбилиси, Гудаури",
                h1="Застряли в грязи? Застряли в снегу? Вытащим",
                lead="Вытащим застрявшую машину или машину из кювета в Тбилиси и окрестностях — лебёдкой, краном или внедорожником. Позвоните или пришлите геолокацию — приедем днём и ночью.",
-               kicker="Помощь застрявшим · 24/7", photo_alt="Наш красный эвакуатор на заснеженной лесной дороге"),
+               kicker="Помощь застрявшим · 24/7", photo_alt="Колесо машины — помощь на дороге 24/7"),
 }
 
 # 24px line icons (stroke) — one consistent set
@@ -116,7 +116,7 @@ def page(key, group, icon, img, slug, ka, en, ru):
 
 
 # ------------------------------------------------------------------ CASES
-page("mud", "case", "mud", "field", dict(ka="talaxshi-charchenili-manqanis-amoyvana", en="car-stuck-in-mud", ru="vytashchit-mashinu-iz-gryazi"),
+page("mud", "case", "mud", "mud", dict(ka="talaxshi-charchenili-manqanis-amoyvana", en="car-stuck-in-mud", ru="vytashchit-mashinu-iz-gryazi"),
      ka=dict(title="ტალახში ჩარჩენილი მანქანის ამოყვანა — ტალახიდან ამოყვანა 24/7", h1="ტალახში ჩარჩენილი მანქანის ამოყვანა",
              desc="ტალახიდან ამოყვანა თბილისსა და შემოგარენში: ჩარჩენილ მანქანას ჯალამბრით ან ჯიპით ამოგიყვანთ — ეზოში, სოფლის გზაზე, მინდორში, 24/7. ☎ 514 90 80 90",
              kw="ტალახიდან ამოყვანა, ტალახში ჩარჩენილი მანქანა, ჩარჩენილი მანქანის ამოყვანა, მანქანის ამოყვანა, ბუქსირით დახმარება",
@@ -151,7 +151,7 @@ page("mud", "case", "mud", "field", dict(ka="talaxshi-charchenili-manqanis-amoyv
              faq=[("Сколько времени занимает?", "Обычно на месте — от нескольких минут до получаса, в зависимости от того, насколько глубоко застряли."),
                   ("Выдержит ли буксировочная проушина?", "Мы знаем, за что зацепить трос, чтобы не повредить машину.")]))
 
-page("snow", "case", "snow", "snow", dict(ka="tovlshi-charchenili-manqanis-amoyvana", en="car-stuck-in-snow", ru="vytashchit-mashinu-iz-snega"),
+page("snow", "case", "snow", "snowcar", dict(ka="tovlshi-charchenili-manqanis-amoyvana", en="car-stuck-in-snow", ru="vytashchit-mashinu-iz-snega"),
      ka=dict(title="თოვლში ჩარჩენილი მანქანის ამოყვანა — ნამქერიდან, თოვლიდან 24/7", h1="თოვლში ჩარჩენილი მანქანის ამოყვანა",
              desc="თოვლში ან ნამქერში ჩარჩენილი მანქანის ამოყვანა თბილისის შემოგარენში, გუდაურსა და ბაკურიანში — ჯალამბრით ან ჯიპით, დღე და ღამე. ☎ 514 90 80 90",
              kw="თოვლში ჩარჩენილი მანქანა, თოვლიდან ამოყვანა, ნამქერი, ჩარჩენილი მანქანის ამოყვანა, გუდაური, ბაკურიანი",
@@ -186,7 +186,7 @@ page("snow", "case", "snow", "snow", dict(ka="tovlshi-charchenili-manqanis-amoyv
              faq=[("Вытаскиваете из снега ночью?", "Да — работаем 24/7, в снег и мороз тоже."),
                   ("Приезжаете в горы?", "Да — в Гудаури и Бакуриани тоже; время приезда зависит от расстояния.")]))
 
-page("ditch", "case", "ditch", "crane", dict(ka="arxshi-chavardnili-manqanis-amoyvana", en="car-stuck-in-ditch", ru="vytashchit-mashinu-iz-kyuveta"),
+page("ditch", "case", "ditch", "ditch", dict(ka="arxshi-chavardnili-manqanis-amoyvana", en="car-stuck-in-ditch", ru="vytashchit-mashinu-iz-kyuveta"),
      ka=dict(title="არხში ჩავარდნილი მანქანის ამოყვანა — ამწით და ჯალამბრით 24/7", h1="არხში ჩავარდნილი მანქანის ამოყვანა",
              desc="გზისპირა არხში ან ფერდზე ჩავარდნილი მანქანის ამოყვანა თბილისსა და შემოგარენში — ამწით ან ჯალამბრით, ზედმეტი დაზიანების გარეშე, 24/7. ☎ 514 90 80 90",
              kw="ჩავარდნილი მანქანის ამოყვანა, არხში ჩავარდნილი მანქანა, მანქანის ამოყვანა, ამწით ამოყვანა, ჯალამბარი",
@@ -221,7 +221,7 @@ page("ditch", "case", "ditch", "crane", dict(ka="arxshi-chavardnili-manqanis-amo
              faq=[("Вытащите без повреждений?", "Да — подберём способ (кран или лебёдка), чтобы не повредить кузов и бампер ещё больше."),
                   ("Произошла авария — что делать?", "Если есть пострадавшие — звоните 112. Затем нам: вытащим машину и при необходимости отвезём в сервис.")]))
 
-page("pit", "case", "pit", "loaded", dict(ka="ormoshi-chavardnili-borblis-amoyvana", en="wheel-stuck-in-pothole", ru="vytashchit-mashinu-iz-yamy"),
+page("pit", "case", "pit", "pothole", dict(ka="ormoshi-chavardnili-borblis-amoyvana", en="wheel-stuck-in-pothole", ru="vytashchit-mashinu-iz-yamy"),
      ka=dict(title="ორმოში ჩავარდნილი ბორბალი — მანქანის ამოყვანა 24/7", h1="ორმოში ჩავარდნილი ბორბლის ამოყვანა",
              desc="ბორბალი ორმოში, ღია ჭაში ან თხრილში ჩავარდა? მანქანას ჯალამბრით ან ამწით ამოგიყვანთ თბილისსა და შემოგარენში, 24/7. ☎ 514 90 80 90",
              kw="ორმოში ჩავარდნილი მანქანა, ჩავარდნილი მანქანის ამოყვანა, ჭაში ჩავარდნილი ბორბალი, მანქანის ამოყვანა",
@@ -256,7 +256,7 @@ page("pit", "case", "pit", "loaded", dict(ka="ormoshi-chavardnili-borblis-amoyva
              faq=[("Колесо провалилось в люк — что делать?", "Заглушите двигатель, включите аварийку и пришлите геолокацию — вытащим краном или лебёдкой."),
                   ("Пострадал ли диск?", "Осмотрим после того, как вытащим. Если диск или шина повреждены, отвезём машину в сервис.")]))
 
-page("ice", "case", "ice", "snow", dict(ka="yinulze-agmartze-daxmareba", en="car-cant-get-up-icy-hill", ru="mashina-ne-edet-v-goru-gololed"),
+page("ice", "case", "ice", "icyroad", dict(ka="yinulze-agmartze-daxmareba", en="car-cant-get-up-icy-hill", ru="mashina-ne-edet-v-goru-gololed"),
      ka=dict(title="მოყინულ აღმართზე ვერ ამოდის? დახმარება ყინულზე 24/7", h1="მოყინულ აღმართზე ვერ ამოდის",
              desc="მანქანა მოყინულ აღმართზე ვერ ადის ან უკან სრიალებს? ჯალამბრით ან ჯიპით ავიყვანთ აღმართზე თბილისის შემოგარენში და მთის გზებზე, 24/7. ☎ 514 90 80 90",
              kw="ყინულზე ვერ ამოდის, მოყინული აღმართი, მანქანა სრიალებს, ზამთარში დახმარება გზაზე, მანქანის ამოყვანა",
@@ -291,7 +291,7 @@ page("ice", "case", "ice", "snow", dict(ka="yinulze-agmartze-daxmareba", en="car
              faq=[("Машину скатывает назад по льду — что делать?", "Остановитесь, поставьте на ручник, включите аварийку и звоните — затащим лебёдкой."),
                   ("Не могу выехать со двора из-за льда — поможете?", "Да — выведем машину со двора на твёрдую дорогу.")]))
 
-page("sand", "case", "sand", "field-front", dict(ka="qvishashi-charchenili-manqanis-amoyvana", en="car-stuck-in-sand", ru="zastryal-v-peske"),
+page("sand", "case", "sand", "sand", dict(ka="qvishashi-charchenili-manqanis-amoyvana", en="car-stuck-in-sand", ru="zastryal-v-peske"),
      ka=dict(title="ქვიშაში ან ხრეშში ჩარჩენილი მანქანის ამოყვანა — მდინარის პირას", h1="ქვიშაში ან ხრეშში ჩარჩენილი მანქანა",
              desc="მდინარის ან ტბის პირას ქვიშაში ან ხრეშში ჩარჩით? მანქანას ჯიპით ან ჯალამბრით ამოგიყვანთ — თბილისის ზღვა, ლისი, მტკვრის და არაგვის ნაპირები. ☎ 514 90 80 90",
              kw="ქვიშაში ჩარჩენილი მანქანა, ხრეშში ჩარჩა, მდინარის პირას ჩარჩენილი მანქანა, მანქანის ამოყვანა",
@@ -326,7 +326,7 @@ page("sand", "case", "sand", "field-front", dict(ka="qvishashi-charchenili-manqa
              faq=[("Застрял у озера — приедете?", "Да — к Тбилисскому морю, Лиси и на берега рек тоже приезжаем."),
                   ("Как будете вытаскивать?", "Обычно внедорожником на динамическом тросе или лебёдкой — по месту.")]))
 
-page("highcenter", "case", "highcenter", "frost", dict(ka="dzirit-damjdari-manqanis-amoyvana", en="car-high-centered", ru="mashina-sela-na-bryukho"),
+page("highcenter", "case", "highcenter", "stuck4x4", dict(ka="dzirit-damjdari-manqanis-amoyvana", en="car-high-centered", ru="mashina-sela-na-bryukho"),
      ka=dict(title="ძირით დამჯდარი მანქანის ამოყვანა — ბორდიურზე, ქვაზე, კოლეაზე", h1="ძირით დამჯდარი მანქანის ამოყვანა",
              desc="მანქანა ძირით დაჯდა ბორდიურზე, ქვაზე ან ღრმა კოლეაზე და ბორბლები ჰაერშია? ფრთხილად ჩამოვიყვანთ ჯალამბრით ან ამწით, ძირის დაზიანების გარეშე. ☎ 514 90 80 90",
              kw="მანქანა ძირით დაჯდა, ძირით დამჯდარი მანქანა, ბორდიურზე დაჯდა, მანქანის ამოყვანა",
@@ -361,7 +361,7 @@ page("highcenter", "case", "highcenter", "frost", dict(ka="dzirit-damjdari-manqa
              faq=[("Машина повисла на бордюре — съехать самому?", "Не стоит — можно повредить днище. Позвоните, снимем аккуратно."),
                   ("Течёт масло — что делать?", "Заглушите двигатель и не заводите. Позвоните — отвезём машину в сервис.")]))
 
-page("offroad", "case", "offroad", "field-side", dict(ka="gzidan-gadasuli-manqanis-amoyvana", en="off-road-vehicle-recovery", ru="vytashchit-mashinu-s-bezdorozhya"),
+page("offroad", "case", "offroad", "offroad", dict(ka="gzidan-gadasuli-manqanis-amoyvana", en="off-road-vehicle-recovery", ru="vytashchit-mashinu-s-bezdorozhya"),
      ka=dict(title="გზიდან გადასული მანქანის ამოყვანა — ტყე, მინდორი, სოფლის გზა", h1="გზიდან გადასული მანქანის ამოყვანა",
              desc="ტყის, მინდვრის ან სოფლის გზაზე ჩარჩით? გზიდან გადასულ მანქანას ჯიპით ან ჯალამბრით ამოგიყვანთ — სადაც ჩვეულებრივი ევაკუატორი ვერ მიდის. ☎ 514 90 80 90",
              kw="გზიდან გადასული მანქანა, ტყის გზაზე ჩარჩენილი მანქანა, მანქანის ამოყვანა, ჯიპით ამოყვანა, ოფროუდი",
@@ -396,7 +396,7 @@ page("offroad", "case", "offroad", "field-side", dict(ka="gzidan-gadasuli-manqan
              faq=[("Застрял в лесу и не знаю адреса — что делать?", "Пришлите геолокацию в WhatsApp — увидим точную точку на карте."),
                   ("Внедорожник тоже застрял — вытащите?", "Да — вытаскиваем и внедорожники.")]))
 
-page("construction", "case", "construction", "field", dict(ka="samsheneblo-obieqtze-charchenili-manqana", en="vehicle-stuck-on-construction-site", ru="zastryal-na-stroyke"),
+page("construction", "case", "construction", "construction", dict(ka="samsheneblo-obieqtze-charchenili-manqana", en="vehicle-stuck-on-construction-site", ru="zastryal-na-stroyke"),
      ka=dict(title="სამშენებლო ობიექტზე ჩარჩენილი მანქანის ამოყვანა — სატვირთოც", h1="სამშენებლო ობიექტზე ჩარჩენილი მანქანა",
              desc="სამშენებლო ობიექტზე ან ტალახიან ეზოში ჩარჩა მანქანა, მიკროავტობუსი ან სატვირთო? ჯალამბრით ან ჯიპით ამოვიყვანთ, რომ სამუშაო არ შეჩერდეს. ☎ 514 90 80 90",
              kw="სამშენებლო ობიექტზე ჩარჩენილი მანქანა, ჩარჩენილი სატვირთო, ტალახიანი ეზო, მანქანის ამოყვანა",
@@ -432,7 +432,7 @@ page("construction", "case", "construction", "field", dict(ka="samsheneblo-obieq
                   ("Нужно регулярно — возможно?", "Да — позвоните, и мы запомним адрес объекта.")]))
 
 # ------------------------------------------------------------------ VEHICLES
-page("truck", "vehicle", "truck", "loaded", dict(ka="satvirtos-da-mikroavtobusis-amoyvana", en="truck-and-van-recovery", ru="vytashchit-gruzovik-mikroavtobus"),
+page("truck", "vehicle", "truck", "trucks", dict(ka="satvirtos-da-mikroavtobusis-amoyvana", en="truck-and-van-recovery", ru="vytashchit-gruzovik-mikroavtobus"),
      ka=dict(title="სატვირთოსა და მიკროავტობუსის ამოყვანა — ტალახიდან, თოვლიდან 24/7", h1="სატვირთოსა და მიკროავტობუსის ამოყვანა",
              desc="ჩარჩენილი სატვირთოს, მიკროავტობუსისა და ფურგონის ამოყვანა ტალახიდან, თოვლიდან და არხიდან — თბილისსა და შემოგარენში, 24/7. ☎ 514 90 80 90",
              kw="სატვირთოს ამოყვანა, მიკროავტობუსის ამოყვანა, ჩარჩენილი სატვირთო, ჩარჩენილი მანქანის ამოყვანა",
@@ -467,7 +467,7 @@ page("truck", "vehicle", "truck", "loaded", dict(ka="satvirtos-da-mikroavtobusis
              faq=[("Вытащите гружёный грузовик?", "Зависит от веса и места — назовите детали при звонке, и мы скажем."),
                   ("Микроавтобус застрял в снегу — приедете?", "Да — микроавтобусы и фургоны вытаскиваем часто.")]))
 
-page("moto", "vehicle", "moto", "field-side", dict(ka="motociklis-da-kvadrociklis-amoyvana", en="motorcycle-atv-recovery", ru="vytashchit-mototsikl-kvadrotsikl"),
+page("moto", "vehicle", "moto", "atv", dict(ka="motociklis-da-kvadrociklis-amoyvana", en="motorcycle-atv-recovery", ru="vytashchit-mototsikl-kvadrotsikl"),
      ka=dict(title="მოტოციკლისა და კვადროციკლის ამოყვანა — ტალახიდან და ხევიდან", h1="მოტოციკლისა და კვადროციკლის ამოყვანა",
              desc="ჩარჩენილი ან ჩავარდნილი მოტოციკლის, კვადროციკლისა და ბაგის ამოყვანა ტალახიდან, ხევიდან და მთის ბილიკიდან — თბილისის შემოგარენში. ☎ 514 90 80 90",
              kw="მოტოციკლის ამოყვანა, კვადროციკლის ამოყვანა, კვადროციკლი ჩარჩა, მოტოციკლი ტალახში",
@@ -573,7 +573,7 @@ page("crane", "method", "crane", "crane", dict(ka="amwit-amoyvana", en="crane-li
              faq=[("Кран поднимет любую машину?", "Зависит от веса и места — назовите детали при звонке."),
                   ("Подъём краном дороже?", "Зависит от ситуации — пришлите фото и геолокацию, согласуем цену заранее.")]))
 
-page("4x4", "method", "4x4", "field-front", dict(ka="jipit-amoyvana-trosit", en="4x4-recovery-tow-strap", ru="vytashchit-vnedorozhnikom"),
+page("4x4", "method", "4x4", "suvmud", dict(ka="jipit-amoyvana-trosit", en="4x4-recovery-tow-strap", ru="vytashchit-vnedorozhnikom"),
      ka=dict(title="ჯიპით ამოყვანა ტროსით — ბუქსირით დახმარება ტალახსა და თოვლში", h1="ჯიპით ამოყვანა ტროსით",
              desc="ბუქსირით დახმარება ჯიპით: ჩარჩენილ მანქანას დინამიკური ტროსით ან ჯალამბრით ამოვიყვანთ ტალახიდან, თოვლიდან და ტყის გზიდან — იქ, სადაც ევაკუატორი ვერ მიდის. ☎ 514 90 80 90",
              kw="ბუქსირით დახმარება, ჯიპით ამოყვანა, საბუქსირე ტროსი, მანქანის ბუქსირება, ჩარჩენილი მანქანის ამოყვანა",
@@ -609,7 +609,7 @@ page("4x4", "method", "4x4", "field-front", dict(ka="jipit-amoyvana-trosit", en=
                   ("У машины нет буксировочного крюка — что делать?", "Закрепим трос в правильной надёжной точке — мы знаем где.")]))
 
 # ------------------------------------------------------------------ AREAS
-page("areas", "area", "area", "frost", dict(ka="sad-vmushaobt", en="service-area", ru="zona-raboty"),
+page("areas", "area", "area", "tbilisi", dict(ka="sad-vmushaobt", en="service-area", ru="zona-raboty"),
      ka=dict(title="სად ვმუშაობთ — მანქანის ამოყვანა თბილისსა და შემოგარენში", h1="სად ვმუშაობთ",
              desc="ჩარჩენილი მანქანის ამოყვანა თბილისის შემოგარენში (წყნეთი, კოჯორი, ოქროყანა, თბილისის ზღვა, ლისი), მცხეთაში, საგურამოში, რუსთავში, გუდაურსა და ბაკურიანში. ☎ 514 90 80 90",
              kw="მანქანის ამოყვანა თბილისი, წყნეთი, კოჯორი, მცხეთა, საგურამო, რუსთავი, გუდაური, ბაკურიანი",
@@ -644,7 +644,7 @@ page("areas", "area", "area", "frost", dict(ka="sad-vmushaobt", en="service-area
              faq=[("В центр Тбилиси тоже приезжаете?", "Да — по всему Тбилиси, а также в окрестности и на горные курорты."),
                   ("Как быстро приедете?", "Зависит от расстояния и состояния дороги — точно скажем при звонке.")]))
 
-page("gudauri", "area", "mountain", "snow", dict(ka="gudaurshi-charchenili-manqanis-amoyvana", en="stuck-in-snow-gudauri", ru="zastryal-v-snegu-gudauri"),
+page("gudauri", "area", "mountain", "gudauri", dict(ka="gudaurshi-charchenili-manqanis-amoyvana", en="stuck-in-snow-gudauri", ru="zastryal-v-snegu-gudauri"),
      ka=dict(title="გუდაურში ჩარჩენილი მანქანის ამოყვანა — თოვლი, ყაზბეგის გზა", h1="გუდაურში ჩარჩენილი მანქანის ამოყვანა",
              desc="გუდაურში, ჯვრის უღელტეხილზე ან ყაზბეგის გზაზე თოვლში ჩარჩით? მანქანას ჯალამბრით ან ჯიპით ამოგიყვანთ, დღე და ღამე. ☎ 514 90 80 90",
              kw="გუდაურში ჩარჩენილი მანქანა, გუდაური თოვლი, ყაზბეგის გზა, ჯვრის უღელტეხილი, მანქანის ამოყვანა",
@@ -679,7 +679,7 @@ page("gudauri", "area", "mountain", "snow", dict(ka="gudaurshi-charchenili-manqa
              faq=[("Как быстро приедете в Гудаури?", "Гудаури далеко от Тбилиси, поэтому всё зависит от дороги и погоды — точно скажем при звонке."),
                   ("Перевал закрыт — всё равно приедете?", "Когда дорога закрыта, движение ограничено — позвоните, и вместе найдём решение.")]))
 
-page("bakuriani", "area", "mountain", "snow", dict(ka="bakurianshi-charchenili-manqanis-amoyvana", en="stuck-in-snow-bakuriani", ru="zastryal-v-snegu-bakuriani"),
+page("bakuriani", "area", "mountain", "bakuriani", dict(ka="bakurianshi-charchenili-manqanis-amoyvana", en="stuck-in-snow-bakuriani", ru="zastryal-v-snegu-bakuriani"),
      ka=dict(title="ბაკურიანში ჩარჩენილი მანქანის ამოყვანა — თოვლი და ყინული", h1="ბაკურიანში ჩარჩენილი მანქანის ამოყვანა",
              desc="ბაკურიანში ან ბორჯომი–ბაკურიანის გზაზე თოვლში ან ყინულზე ჩარჩით? მანქანას ჯალამბრით ან ჯიპით ამოგიყვანთ. ☎ 514 90 80 90",
              kw="ბაკურიანში ჩარჩენილი მანქანა, ბაკურიანი თოვლი, ბორჯომი ბაკურიანის გზა, მანქანის ამოყვანა",
