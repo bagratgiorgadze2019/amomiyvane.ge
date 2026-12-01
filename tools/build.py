@@ -501,6 +501,23 @@ def robots():
     (ROOT / "robots.txt").write_text("User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"Sitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
 
 
+def md_link(m):
+    """llms.txt (llmstxt.org): links must be Markdown [label](url), not bare URLs."""
+    u = m.group(0)
+    path = re.sub(r"^https?://[^/]+", "", u)
+    if "wa.me" in u:
+        label = "WhatsApp"
+    elif path.endswith(".txt") or path.endswith(".xml"):
+        label = path.strip("/")
+    elif path.startswith("/en/"):
+        label = "English"
+    elif path.startswith("/ru/"):
+        label = "Русский"
+    else:
+        label = "ქართული"
+    return f"[{label}]({u})"
+
+
 def llms(all_md):
     L = [f"# {BRAND}", "",
          "> Stuck vehicle recovery in Tbilisi, Georgia and around — 24/7. We pull out cars, SUVs, minibuses, vans, trucks, motorcycles and ATVs "
@@ -516,7 +533,7 @@ def llms(all_md):
     for name, obj in (("Guide — car stuck, what to do", GUIDE), ("About", ABOUT), ("Contact", CONTACT)):
         L.append(f"- {name}: " + " · ".join(f"{SITE}{url_of(obj['slug'], l)}" for l in LANGS))
     L += ["", "## Machine-readable copies", "", f"Every page has a Markdown copy at <page>/index.md (also index.html.md). Full text: {SITE}/llms-full.txt", ""]
-    (ROOT / "llms.txt").write_text("\n".join(L), encoding="utf-8")
+    (ROOT / "llms.txt").write_text(re.sub(r"(?<![(\[])https?://[^\s)<>·]+", md_link, "\n".join(L)), encoding="utf-8")
     (ROOT / "llms-full.txt").write_text(f"# {BRAND} — full text of all pages\n\n" + "\n\n---\n\n".join(all_md), encoding="utf-8")
 
 
