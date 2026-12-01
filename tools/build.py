@@ -140,10 +140,11 @@ def picture(name, alt, eager=False):
 
 
 def thumb(name, alt):
+    """card thumbnail (shown ~80-96px): small 192/288px files so phones and desktops don't download 480px images"""
     w, h = IMG[name]
-    ss = lambda ext: f"/assets/{name}-480.{ext} 480w"
+    ss = lambda ext: f"/assets/{name}-192.{ext} 192w, /assets/{name}-288.{ext} 288w"
     return (f'<picture><source type="image/avif" srcset="{ss("avif")}" sizes="96px"><source type="image/webp" srcset="{ss("webp")}" sizes="96px">'
-            f'<img src="/assets/{name}-480.jpg" width="480" height="{round(480 * h / w)}" alt="{escape(alt)}" loading="lazy" decoding="async" class="h-full w-full object-cover"></picture>')
+            f'<img src="/assets/{name}-192.jpg" width="192" height="{round(192 * h / w)}" alt="{escape(alt)}" loading="lazy" decoding="async" class="h-full w-full object-cover"></picture>')
 
 
 def faq_html(items):
