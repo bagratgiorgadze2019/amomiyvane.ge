@@ -30,6 +30,11 @@
 - About: [ქართული](https://amomiyvane.ge/ka/chven-shesakheb/) · [English](https://amomiyvane.ge/en/about/) · [Русский](https://amomiyvane.ge/ru/o-nas/)
 - Contact: [ქართული](https://amomiyvane.ge/ka/kontaqti/) · [English](https://amomiyvane.ge/en/contact/) · [Русский](https://amomiyvane.ge/ru/kontakty/)
 
-## Machine-readable copies
+## Markdown for AI (index.md on every page)
 
-Every page has a Markdown copy at <page>/index.md (also index.html.md). Full text: [llms-full.txt](https://amomiyvane.ge/llms-full.txt)
+Every page on this site has a clean Markdown copy for AI assistants and LLMs — same content, no HTML, menus or scripts.
+- Rule: add `index.md` to any page URL (also available as `index.html.md`). Each HTML page also links to it with `<link rel="alternate" type="text/markdown">`.
+- Example: [https://amomiyvane.ge/index.md](https://amomiyvane.ge/index.md) (Georgian home) · [https://amomiyvane.ge/en/index.md](https://amomiyvane.ge/en/index.md) · [https://amomiyvane.ge/ru/index.md](https://amomiyvane.ge/ru/index.md)
+- Example: [https://amomiyvane.ge/ka/talaxshi-charchenili-manqanis-amoyvana/index.md](https://amomiyvane.ge/ka/talaxshi-charchenili-manqanis-amoyvana/index.md) · [https://amomiyvane.ge/ru/vytashchit-mashinu-iz-gryazi/index.md](https://amomiyvane.ge/ru/vytashchit-mashinu-iz-gryazi/index.md)
+- Full text of all pages in one file: [llms-full.txt](https://amomiyvane.ge/llms-full.txt)
+- Sitemap of all pages with language alternates: [sitemap.xml](https://amomiyvane.ge/sitemap.xml)

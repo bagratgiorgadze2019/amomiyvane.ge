@@ -532,7 +532,13 @@ def llms(all_md):
         L.append(f"- {p['en']['h1']} ({p['ka']['h1']}): " + " · ".join(f"{SITE}{url_of(p['slug'], l)}" for l in LANGS))
     for name, obj in (("Guide — car stuck, what to do", GUIDE), ("About", ABOUT), ("Contact", CONTACT)):
         L.append(f"- {name}: " + " · ".join(f"{SITE}{url_of(obj['slug'], l)}" for l in LANGS))
-    L += ["", "## Machine-readable copies", "", f"Every page has a Markdown copy at <page>/index.md (also index.html.md). Full text: {SITE}/llms-full.txt", ""]
+    L += ["", "## Markdown for AI (index.md on every page)", "",
+          "Every page on this site has a clean Markdown copy for AI assistants and LLMs — same content, no HTML, menus or scripts.",
+          "- Rule: add `index.md` to any page URL (also available as `index.html.md`). Each HTML page also links to it with `<link rel=\"alternate\" type=\"text/markdown\">`.",
+          f"- Example: [{SITE}/index.md]({SITE}/index.md) (Georgian home) · [{SITE}/en/index.md]({SITE}/en/index.md) · [{SITE}/ru/index.md]({SITE}/ru/index.md)",
+          f"- Example: [{SITE}/ka/talaxshi-charchenili-manqanis-amoyvana/index.md]({SITE}/ka/talaxshi-charchenili-manqanis-amoyvana/index.md) · [{SITE}/ru/vytashchit-mashinu-iz-gryazi/index.md]({SITE}/ru/vytashchit-mashinu-iz-gryazi/index.md)",
+          f"- Full text of all pages in one file: [llms-full.txt]({SITE}/llms-full.txt)",
+          f"- Sitemap of all pages with language alternates: [sitemap.xml]({SITE}/sitemap.xml)", ""]
     (ROOT / "llms.txt").write_text(re.sub(r"(?<![(\[])https?://[^\s)<>·]+", md_link, "\n".join(L)), encoding="utf-8")
     (ROOT / "llms-full.txt").write_text(f"# {BRAND} — full text of all pages\n\n" + "\n\n---\n\n".join(all_md), encoding="utf-8")
 
