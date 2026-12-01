@@ -70,19 +70,19 @@ HOME = {
                kw="მანქანის ამოყვანა, ჩარჩენილი მანქანის ამოყვანა, ჩავარდნილი მანქანის ამოყვანა, ტალახიდან ამოყვანა, თოვლიდან ამოყვანა, ბუქსირით დახმარება, ჯალამბარი, თბილისი",
                h1="ჩარჩი ტალახში? ჩარჩი თოვლში? ამოგიყვანთ",
                lead="ჩარჩენილი ან არხში ჩავარდნილი მანქანის ამოყვანა თბილისსა და შემოგარენში — ჯალამბრით, ამწით ან ჯიპით. დაგვირეკეთ ან გამოგვიგზავნეთ ლოკაცია — ჩამოვალთ დღე და ღამე.",
-               kicker="მანქანის ამოყვანა · 24/7", photo_alt="მანქანის ბორბალი — დახმარება გზაზე 24/7"),
+               kicker="მანქანის ამოყვანა · 24/7", photo_alt="ჩვენი ევაკუატორი მანქანით ზამთრის გზაზე"),
     "en": dict(title="Car stuck in mud or snow? Vehicle recovery in Tbilisi 24/7",
                desc="Car stuck in mud or snow? We pull out stuck and ditched vehicles in Tbilisi and around, Gudauri and Bakuriani — with a winch, crane or 4x4, 24/7. ☎ +995 514 90 80 90",
                kw="car stuck in mud Tbilisi, car stuck in snow Georgia, vehicle recovery Tbilisi, winch out service, car stuck in ditch, Gudauri stuck in snow",
                h1="Stuck in mud? Stuck in snow? We'll pull you out",
                lead="Recovery of stuck and ditched vehicles in Tbilisi and around — with a winch, a crane or a 4x4. Call us or send your location — we come day and night.",
-               kicker="Vehicle recovery · 24/7", photo_alt="Car wheel — roadside help 24/7"),
+               kicker="Vehicle recovery · 24/7", photo_alt="Our tow truck with a recovered car on a winter road"),
     "ru": dict(title="Вытащить машину из грязи и снега в Тбилиси — помощь 24/7",
                desc="Застряли в грязи или снегу? Вытащим застрявшую машину или машину из кювета в Тбилиси и окрестностях, в Гудаури и Бакуриани — лебёдкой, краном или внедорожником, 24/7. ☎ +995 514 90 80 90",
                kw="вытащить машину из грязи, вытащить машину из снега, вытащить машину из кювета, застрял в грязи помощь, застрял в снегу помощь, Тбилиси, Гудаури",
                h1="Застряли в грязи? Застряли в снегу? Вытащим",
                lead="Вытащим застрявшую машину или машину из кювета в Тбилиси и окрестностях — лебёдкой, краном или внедорожником. Позвоните или пришлите геолокацию — приедем днём и ночью.",
-               kicker="Помощь застрявшим · 24/7", photo_alt="Колесо машины — помощь на дороге 24/7"),
+               kicker="Помощь застрявшим · 24/7", photo_alt="Наш эвакуатор с машиной на зимней дороге"),
 }
 
 # 24px line icons (stroke) — one consistent set

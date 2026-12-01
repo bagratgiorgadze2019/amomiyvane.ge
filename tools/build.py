@@ -29,7 +29,7 @@ TODAY = date.today().isoformat()
 INDEXNOW_KEY = "3079b0de74bc0c29d8bc07dab9c561d2"
 # real pixel sizes of the responsive images (never upscaled)
 IMG = {"snow": (900, 675), "frost": (960, 540), "loaded": (960, 540), "field": (960, 540), "field-side": (960, 540),
-       "field-front": (960, 540), "crane": (960, 720), "hero": (800, 600),
+       "field-front": (960, 540), "crane": (960, 720), "hero": (960, 720),
        # free photos, Unsplash License (commercial use OK, no attribution required) — sources in assets/PHOTO-CREDITS.txt
        "mud": (960, 643), "snowcar": (960, 640), "ditch": (960, 636), "pothole": (960, 720), "icyroad": (960, 640), "sand": (960, 640),
        "stuck4x4": (960, 540), "offroad": (960, 540), "construction": (960, 640), "trucks": (960, 720), "atv": (960, 720), "suvmud": (960, 640),
