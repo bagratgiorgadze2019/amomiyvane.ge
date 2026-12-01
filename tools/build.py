@@ -33,7 +33,7 @@ IMG = {"snow": (900, 675), "frost": (960, 540), "loaded": (960, 540), "field": (
        # free photos, Unsplash License (commercial use OK, no attribution required) — sources in assets/PHOTO-CREDITS.txt
        "mud": (960, 643), "snowcar": (960, 640), "ditch": (960, 636), "pothole": (960, 720), "icyroad": (960, 640), "sand": (960, 640),
        "stuck4x4": (960, 540), "offroad": (960, 540), "construction": (960, 640), "trucks": (960, 720), "atv": (960, 720), "suvmud": (960, 640),
-       "tbilisi": (960, 720), "gudauri": (960, 640), "bakuriani": (960, 720), "winch": (960, 720)}
+       "tbilisi": (960, 720), "gudauri": (960, 640), "bakuriani": (960, 720), "winch": (960, 720), "cranetruck": (960, 720)}
 AREAS_SERVED = ["Tbilisi", "Tskneti", "Kojori", "Okrokana", "Mtskheta", "Saguramo", "Natakhtari", "Rustavi", "Gardabani", "Gudauri", "Bakuriani"]
 
 ICON = lambda d, cls="h-6 w-6": f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
@@ -179,7 +179,7 @@ def contact_section(lang, topic):
 
 def business_ld(lang):
     return {"@type": "AutomotiveBusiness", "@id": BIZ_ID, "name": BRAND, "url": SITE + "/", "telephone": PHONE, "email": EMAIL,
-            "image": f"{SITE}/assets/og-share.jpg", "logo": f"{SITE}/assets/icon-512.png", "description": HOME[lang]["desc"].split(" ☎")[0],
+            "image": f"{SITE}/assets/og-cover.jpg", "logo": f"{SITE}/assets/icon-512.png", "description": HOME[lang]["desc"].split(" ☎")[0],
             "address": {"@type": "PostalAddress", "addressLocality": "Tbilisi", "addressCountry": "GE"},
             "areaServed": [{"@type": "Place", "name": a} for a in AREAS_SERVED], "knowsLanguage": list(LANGS),
             "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -211,14 +211,14 @@ def page(lang, url, urls, title, desc, kw, schema, body, topic, og_type="website
 <meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(desc)}">
 <meta property="og:url" content="{SITE}{url}">
-<meta property="og:image" content="{SITE}/assets/og-share.jpg">
+<meta property="og:image" content="{SITE}/assets/og-cover.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="{LOCALE[lang]}">
 {loc_alts}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{escape(title)}">
 <meta name="twitter:description" content="{escape(desc)}">
-<meta name="twitter:image" content="{SITE}/assets/og-share.jpg">
+<meta name="twitter:image" content="{SITE}/assets/og-cover.jpg">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -394,7 +394,7 @@ def build_guide(lang):
   <h2 class="mt-10 font-head text-2xl font-bold">{U['cases_h']}</h2>
   <div class="mt-5 grid gap-3 sm:grid-cols-2">{"".join(card(p, lang) for p in P if p["group"] == "case")}</div>
 </article>'''
-    article = {"@type": "Article", "headline": g["h1"], "description": g["desc"], "inLanguage": lang, "image": [f"{SITE}/assets/og-share.jpg"],
+    article = {"@type": "Article", "headline": g["h1"], "description": g["desc"], "inLanguage": lang, "image": [f"{SITE}/assets/og-cover.jpg"],
                "datePublished": "2026-12-01", "dateModified": "2026-12-01", "mainEntityOfPage": SITE + urls[lang], "author": {"@id": BIZ_ID}, "publisher": {"@id": BIZ_ID}}
     howto = {"@type": "HowTo", "name": g["h1"], "description": g["intro"], "inLanguage": lang,
              "step": [{"@type": "HowToStep", "position": i + 1, "name": t, "text": x} for i, (t, x) in enumerate(g["steps"])]}
