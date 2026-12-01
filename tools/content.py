@@ -99,7 +99,7 @@ I = {
     "truck": '<path d="M2 7h11v9H2zM13 10h4l3 3v3h-7z"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/>',
     "moto": '<circle cx="5.5" cy="16" r="3"/><circle cx="18.5" cy="16" r="3"/><path d="M5.5 16 9 9h4l3 7M13 9l2-3h3"/>',
     "winch": '<rect x="3" y="10" width="7" height="7" rx="1.5"/><path d="M10 13.5h6"/><path d="M16 13.5v2a2.5 2.5 0 0 0 5 0"/><path d="M6.5 10V7"/>',
-    "crane": '<path d="M3 20h10M5 20V8l10-4v4M15 8v5"/><path d="M15 13v1.5a2 2 0 0 1-4 0"/>',
+    "crane": '<path d="M2 17v-4h12v4zM14 14h3.5l2.5 2.5v.5h-6"/><circle cx="5.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/><path d="M5 13 18 4v4.5"/><path d="M18 8.5v1a1.5 1.5 0 0 1-3 0"/>',
     "4x4": '<path d="M3 15V11l2-4h9l3 4h3a1 1 0 0 1 1 1v3z"/><circle cx="7" cy="16" r="2"/><circle cx="17" cy="16" r="2"/><path d="M9 7v4M3 11h18"/>',
     "area": '<path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/>',
     "mountain": '<path d="M2 20l7-12 4 6 3-4 6 10z"/><path d="M7.5 10.5 9 8l1.5 2.5"/>',
