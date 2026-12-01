@@ -1,0 +1,13 @@
+{
+  "name": "amomiyvane.ge",
+  "version": "1.0.0",
+  "description": "Amomiyvane.ge — stuck vehicle recovery (mud, snow, ditch) in Tbilisi and around, ka/en/ru",
+  "private": true,
+  "scripts": {
+    "build": "python3 tools/build.py && tailwindcss -i src/input.css -o assets/styles.css --minify && python3 tools/build.py stamp"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "tailwindcss": "^4.3.1"
+  }
+}
