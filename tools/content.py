@@ -503,7 +503,7 @@ page("moto", "vehicle", "moto", "atv", dict(ka="motociklis-da-kvadrociklis-amoyv
                   ("Отвезёте мотоцикл домой?", "Да — закрепим и отвезём домой или в сервис.")]))
 
 # ------------------------------------------------------------------ METHODS
-page("winch", "method", "winch", "frost", dict(ka="jalambrit-amoyvana", en="winch-out-service", ru="vytashchit-lebedkoy"),
+page("winch", "method", "winch", "winch", dict(ka="jalambrit-amoyvana", en="winch-out-service", ru="vytashchit-lebedkoy"),
      ka=dict(title="ჯალამბრით ამოყვანა — ჩარჩენილი მანქანის ამოყვანა ჯალამბრით 24/7", h1="ჯალამბრით ამოყვანა",
              desc="ჩარჩენილი მანქანის ამოყვანა ჯალამბრით: ტალახიდან, თოვლიდან, არხიდან და ფერდიდან — ნელა, თანაბრად და დაზიანების გარეშე. თბილისი და შემოგარენი, 24/7. ☎ 514 90 80 90",
              kw="ჯალამბრით ამოყვანა, ჯალამბარი, ლებიოდკა, მანქანის ამოყვანა, ჩარჩენილი მანქანის ამოყვანა",

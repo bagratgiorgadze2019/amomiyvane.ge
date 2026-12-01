@@ -33,7 +33,7 @@ IMG = {"snow": (900, 675), "frost": (960, 540), "loaded": (960, 540), "field": (
        # free photos, Unsplash License (commercial use OK, no attribution required) — sources in assets/PHOTO-CREDITS.txt
        "mud": (960, 643), "snowcar": (960, 640), "ditch": (960, 636), "pothole": (960, 720), "icyroad": (960, 640), "sand": (960, 640),
        "stuck4x4": (960, 540), "offroad": (960, 540), "construction": (960, 640), "trucks": (960, 720), "atv": (960, 720), "suvmud": (960, 640),
-       "tbilisi": (960, 720), "gudauri": (960, 640), "bakuriani": (960, 720)}
+       "tbilisi": (960, 720), "gudauri": (960, 640), "bakuriani": (960, 720), "winch": (960, 720)}
 AREAS_SERVED = ["Tbilisi", "Tskneti", "Kojori", "Okrokana", "Mtskheta", "Saguramo", "Natakhtari", "Rustavi", "Gardabani", "Gudauri", "Bakuriani"]
 
 ICON = lambda d, cls="h-6 w-6": f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
