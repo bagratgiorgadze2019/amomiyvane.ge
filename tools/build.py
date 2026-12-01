@@ -93,13 +93,13 @@ def footer(lang, urls):
     cases = "".join(f'<li><a href="{url_of(p["slug"], lang)}" class="hover:text-white">{escape(p[lang]["h1"])}</a></li>' for p in P if p["group"] == "case")
     more = "".join(f'<li><a href="{url_of(p["slug"], lang)}" class="hover:text-white">{escape(p[lang]["h1"])}</a></li>' for p in P if p["group"] != "case")
     info = "".join(f'<li><a href="{h}" class="hover:text-white">{t}</a></li>' for h, t in info_links(lang)[1:])
-    langs = " · ".join(f'<a href="{urls[l]}" hreflang="{l}" lang="{l}" class="hover:text-white">{LANG_NAME[l]}</a>' for l in LANGS)
+    langs = " · ".join(f'<a href="{urls[l]}" hreflang="{l}" lang="{l}" class="inline-flex min-h-11 items-center hover:text-white">{LANG_NAME[l]}</a>' for l in LANGS)
     return f'''<footer class="border-t border-zinc-800 bg-zinc-950 pb-24 md:pb-0">
   <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
     <div>
       <div class="flex items-center gap-2"><img src="/assets/favicon.svg" width="32" height="32" alt="" class="h-8 w-8"><span class="font-head text-lg font-extrabold text-white">Amomiyvane<span class="text-brand-300">.ge</span></span></div>
       <p class="mt-3 text-sm text-zinc-400">{U['footer']}</p>
-      <p class="mt-4 text-sm"><a href="tel:{PHONE}" class="font-semibold text-white">{PHONE_FMT}</a><br><a href="mailto:{EMAIL}" class="text-zinc-300">{EMAIL}</a></p>
+      <p class="mt-3 flex flex-col text-sm"><a href="tel:{PHONE}" class="inline-flex min-h-11 items-center font-semibold text-white">{PHONE_FMT}</a><a href="mailto:{EMAIL}" class="inline-flex min-h-11 items-center text-zinc-300">{EMAIL}</a></p>
       <p class="mt-4 text-sm text-zinc-400">{langs}</p>
     </div>
     <div><h2 class="text-sm font-semibold text-zinc-200">{U['cases']}</h2><ul class="mt-3 space-y-2 text-sm text-zinc-400">{cases}</ul></div>
@@ -366,7 +366,8 @@ def build_guide(lang):
   {breadcrumb_html(crumbs)}
   <h1 class="font-head text-3xl font-extrabold leading-tight sm:text-5xl">{escape(g['h1'])}</h1>
   <p class="mt-4 text-lg leading-relaxed text-zinc-300">{escape(g['intro'])}</p>
-  <ol class="mt-8 space-y-3">{steps}</ol>
+  <h2 class="mt-10 font-head text-2xl font-bold">{escape(g['steps_h'])}</h2>
+  <ol class="mt-5 space-y-3">{steps}</ol>
   <h2 class="mt-10 font-head text-2xl font-bold">{escape(g['safety_h'])}</h2>
   {ul(g['safety'])}
   <div class="mt-10 rounded-2xl bg-gradient-to-br from-brand/20 to-zinc-900 p-6 ring-1 ring-brand/40">
@@ -386,7 +387,7 @@ def build_guide(lang):
     schema = [business_ld(lang), article, howto, faq_ld(g["faq"]), crumbs_ld(crumbs)]
     write(urls[lang], page(lang, urls[lang], urls, g["title"], g["desc"], g["kw"], schema, body, g["h1"], og_type="article"))
     return dict(url=urls[lang], title=g["title"], h1=g["h1"], lead=g["intro"],
-                sections=[(g["h1"], [f"{t} — {x}" for t, x in g["steps"]]), (g["safety_h"], g["safety"])], faq=g["faq"])
+                sections=[(g["steps_h"], [f"{t} — {x}" for t, x in g["steps"]]), (g["safety_h"], g["safety"])], faq=g["faq"])
 
 
 def build_about(lang):
